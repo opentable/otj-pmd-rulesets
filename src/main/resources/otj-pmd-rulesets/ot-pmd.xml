@@ -93,6 +93,8 @@
         <exclude name="UnnecessarySemicolon"/>
     </rule>
     <rule ref="category/java/design.xml">
+        <!-- Spring configuration classes and existing public APIs can require accessible constructors. -->
+        <exclude name="InstantiableUtilityClass" />
         <!-- Frameworks can require public members on package-private classes. -->
         <exclude name="PublicMemberInNonPublicType" />
         <exclude name="SimplifyBooleanReturns" />
