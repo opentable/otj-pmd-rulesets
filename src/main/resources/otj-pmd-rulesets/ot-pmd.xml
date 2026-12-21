@@ -41,6 +41,8 @@
         <exclude name="UnusedLocalVariable" />
     </rule>
     <rule ref="category/java/codestyle.xml">
+        <!-- Declare and initialize locals near their first use. -->
+        <exclude name="LocalVariableDeclarationShouldBeAtStartOfBlock" />
         <exclude name="ModifierOrder" />
         <exclude name="TypeParameterNamingConventions" />
         <exclude name="UselessQualifiedThis" />
@@ -89,6 +91,8 @@
         <exclude name="UnnecessarySemicolon"/>
     </rule>
     <rule ref="category/java/design.xml">
+        <!-- Frameworks can require public members on package-private classes. -->
+        <exclude name="PublicMemberInNonPublicType" />
         <exclude name="SimplifyBooleanReturns" />
         <exclude name="ExceptionAsFlowControl" />
         <exclude name="ClassWithOnlyPrivateConstructorsShouldBeFinal" />
@@ -138,6 +142,8 @@
         </properties>
     </rule>
     <rule ref="category/java/errorprone.xml">
+        <!-- PMD 7.18 moved this rule from design. Keep both exclusions for older PMD versions. -->
+        <exclude name="AvoidCatchingGenericException" />
         <exclude name="AssignmentInOperand" />
         <exclude name="ReplaceJavaUtilDate" />
         <exclude name="ReturnEmptyCollectionRatherThanNull" />

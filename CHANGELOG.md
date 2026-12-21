@@ -1,6 +1,13 @@
 otj-pmd-rulesets changelog
 ==========================
 
+7.0.9
+-----
+* Allow local variables to be initialized where they are declared and
+  public members on non-public types.
+* Keep `AvoidCatchingGenericException` excluded after its move from
+  design to errorprone in PMD 7.18.
+
 7.0.8
 -----
 * Add a shared SpotBugs exclusion ruleset, initially excluding
