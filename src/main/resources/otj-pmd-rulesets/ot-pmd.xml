@@ -39,6 +39,8 @@
         <!-- A prod best left to the ide -->
         <exclude name="ForLoopCanBeForeach" />
         <exclude name="UnusedLocalVariable" />
+        <!-- Allow package-private helpers to share a file with their owning type. -->
+        <exclude name="TypeNameMismatch" />
     </rule>
     <rule ref="category/java/codestyle.xml">
         <!-- Declare and initialize locals near their first use. -->

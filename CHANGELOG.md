@@ -3,6 +3,7 @@ otj-pmd-rulesets changelog
 
 7.0.9
 -----
+* Exclude `TypeNameMismatch` so related top-level types can share a source file.
 * Allow local variables to be initialized where they are declared and
   public members on non-public types.
 * Keep `AvoidCatchingGenericException` excluded after its move from
