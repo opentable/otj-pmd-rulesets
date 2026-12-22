@@ -39,8 +39,14 @@
         <!-- A prod best left to the ide -->
         <exclude name="ForLoopCanBeForeach" />
         <exclude name="UnusedLocalVariable" />
+        <!-- Allow package-private helpers to share a file with their owning type. -->
+        <exclude name="TypeNameMismatch" />
+        <!-- Allow constant-first equals for enum comparisons. -->
+        <exclude name="EnumComparison" />
     </rule>
     <rule ref="category/java/codestyle.xml">
+        <!-- Declare and initialize locals near their first use. -->
+        <exclude name="LocalVariableDeclarationShouldBeAtStartOfBlock" />
         <exclude name="ModifierOrder" />
         <exclude name="TypeParameterNamingConventions" />
         <exclude name="UselessQualifiedThis" />
@@ -89,6 +95,10 @@
         <exclude name="UnnecessarySemicolon"/>
     </rule>
     <rule ref="category/java/design.xml">
+        <!-- Spring configuration classes and existing public APIs can require accessible constructors. -->
+        <exclude name="InstantiableUtilityClass" />
+        <!-- Frameworks can require public members on package-private classes. -->
+        <exclude name="PublicMemberInNonPublicType" />
         <exclude name="SimplifyBooleanReturns" />
         <exclude name="ExceptionAsFlowControl" />
         <exclude name="ClassWithOnlyPrivateConstructorsShouldBeFinal" />
@@ -138,6 +148,8 @@
         </properties>
     </rule>
     <rule ref="category/java/errorprone.xml">
+        <!-- PMD 7.18 moved this rule from design. Keep both exclusions for older PMD versions. -->
+        <exclude name="AvoidCatchingGenericException" />
         <exclude name="AssignmentInOperand" />
         <exclude name="ReplaceJavaUtilDate" />
         <exclude name="ReturnEmptyCollectionRatherThanNull" />

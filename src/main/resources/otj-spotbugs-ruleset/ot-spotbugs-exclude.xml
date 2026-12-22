@@ -23,4 +23,10 @@
   <Match>
     <Bug pattern="USO_UNSAFE_METHOD_SYNCHRONIZATION,USO_UNSAFE_STATIC_METHOD_SYNCHRONIZATION"/>
   </Match>
+  <!-- Immutables clears this construction-only helper before returning the value. -->
+  <Match>
+    <Bug pattern="AT_STALE_THREAD_WRITE_OF_PRIMITIVE"/>
+    <Class name="~.*\.Immutable[^.]+\$InitShim"/>
+    <Annotation name="org.immutables.value.Generated"/>
+  </Match>
 </FindBugsFilter>
