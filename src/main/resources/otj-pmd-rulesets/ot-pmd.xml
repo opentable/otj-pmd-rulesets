@@ -41,6 +41,8 @@
         <exclude name="UnusedLocalVariable" />
         <!-- Allow package-private helpers to share a file with their owning type. -->
         <exclude name="TypeNameMismatch" />
+        <!-- Allow constant-first equals for enum comparisons. -->
+        <exclude name="EnumComparison" />
     </rule>
     <rule ref="category/java/codestyle.xml">
         <!-- Declare and initialize locals near their first use. -->
